@@ -190,7 +190,7 @@ textarea {
       rgba(43, 26, 17, 0.78) 48%,
       rgba(156, 79, 47, 0.28)
     ),
-    url("hero-michael-horse.jpg") 60% center/cover no-repeat;
+    url("optimized/hero-michael-horse.webp") 60% center/cover no-repeat;
 }
 .hero-overlay {
   position: absolute;
@@ -424,6 +424,32 @@ blockquote {
 .section-dark .section-heading p {
   color: #cfc5bb;
 }
+#latest-music {
+  margin-bottom: 56px;
+}
+#latest-music .section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+#latest-music .music-grid + .section-heading {
+  margin-top: 36px;
+}
+#latest-music .track-info h4 {
+  margin: 8px 0;
+  font-size: 1.45rem;
+}
+#latest-music .track-actions {
+  display: flex;
+  flex-wrap: wrap;
+}
+#latest-music .track-actions .button {
+  width: auto;
+}
+
 .music-discovery {
   display: flex;
   flex-wrap: wrap;
